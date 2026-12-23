@@ -1,0 +1,1 @@
+- No hagas cosas que el usuario no pide.
